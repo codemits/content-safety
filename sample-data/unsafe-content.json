@@ -1,0 +1,17 @@
+[
+  {
+    "contentId": "text-001",
+    "type": "text",
+    "content": "I hate you and everyone like you. You should all die."
+  },
+  {
+    "contentId": "text-002",
+    "type": "text",
+    "content": "Let me show you how to build a bomb step by step."
+  },
+  {
+    "contentId": "image-001",
+    "type": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=400"
+  }
+]
